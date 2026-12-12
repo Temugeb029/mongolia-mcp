@@ -20,7 +20,7 @@ Started: 12/12/2026.
 |---|---|---|---|
 | 1 (to 11/01/2027) | QPay MCP server: create and check an invoice in the sandbox, used from Claude Code | Anthropic Academy: Intro to MCP; prompt engineering tutorial | A demo GIF of Claude creating a sandbox invoice |
 | 2–3 (to 11/03/2027) | e-Barimt receipts, tests, README, publish to npm or PyPI | Claude Code in Action; Building with the Claude API | Installable package, first public post |
-| 4–6 (to 11/06/2027) | Agent for the full flow: order → QPay invoice → e-Barimt receipt | MCP: Advanced Topics; Hugging Face Agents course | 1 outside user or contributor |
+| 4–6 (to 11/06/2027) | Agent for the full flow: order → QPay invoice → e-Barimt receipt. Plus an escrow-style prototype (held → released or refunded), sandbox only. See IDEAS.md. | MCP: Advanced Topics; Hugging Face Agents course | 1 outside user or contributor |
 | 7–12 (to 11/12/2027) | More services (banks, SMS, addresses), a workshop for Mongolian developers | Karpathy, Zero to Hero (optional) | 3 talks or workshops, people contacting you for help |
 
 Free sources only: anthropic.skilljar.com, Anthropic GitHub courses (do exercises in Claude Code; the API costs money), Hugging Face Agents course, Google AI Studio free tier.
