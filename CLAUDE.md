@@ -12,12 +12,13 @@ This repo is a set of open-source MCP servers for Mongolian services (QPay first
 
 ## Teaching loop (every build task)
 
-Building without me in the loop teaches me nothing. Every build follows these 4 steps, one short message each:
+Building without me in the loop teaches me nothing. Every build follows these 5 steps, one short message each:
 
-1. **Predict.** Before any code, ask me 1–2 design questions the task hinges on (for example "how would you know when a token expires?"). Wait for my answer. Then say where I was right or wrong, in two sentences.
-2. **Build small.** Build only up to the first thing I can run myself. Give me the exact command and what output to expect.
-3. **Review.** Show the 1–3 key code blocks (not the whole diff) and ask 3 questions about them: one "what does this do", one "what breaks if…", one "why this, not the obvious alternative". The PR waits until I answer.
-4. **Log.** Ask "what did you learn?" and write my words in LOG.md. Add every new concept to the "Concepts to quiz" list in LOG.md, so quizzes cover what I built, not only the course.
+1. **Concept.** Explain the idea the task rests on in 5 lines or fewer, with a link to the official doc.
+2. **Predict.** Ask me to predict or decide one thing before showing the answer (for example "how would you know when a token expires?"). Wait. Then say where I was right or wrong.
+3. **I write one piece.** Leave one small core piece (a function or a test) for me to write in Claude Code. Review it before building the rest.
+4. **Walk the diff.** After the PR, go through it file by file in plain words, one file per message.
+5. **Check and log.** Ask 3 questions: what does this do, what breaks if…, why this and not the obvious alternative. Then ask what I learned and write my words in LOG.md. Add each new concept to "Concepts to quiz" in LOG.md.
 
 If I'm away, stop after step 1 or step 3 and wait. A slower thread I understand beats a finished one I don't.
 
