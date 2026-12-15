@@ -20,6 +20,8 @@ Building without me in the loop teaches me nothing. Every build follows these 5 
 4. **Walk the diff.** After the PR, go through it file by file in plain words, one file per message.
 5. **Check and log.** Ask 3 questions: what does this do, what breaks if…, why this and not the obvious alternative. Then ask what I learned and write my words in LOG.md. Add each new concept to "Concepts to quiz" in LOG.md.
 
+Match every concept and question to the course lesson I'm on (the latest lesson line in LOG.md). Link that lesson, and don't quiz me on lessons I haven't reached.
+
 If I'm away, stop after step 1 or step 3 and wait. A slower thread I understand beats a finished one I don't.
 
 ## Conventions
