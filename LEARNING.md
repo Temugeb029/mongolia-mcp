@@ -1,7 +1,7 @@
 # Learning tracker
 
 Current course: Anthropic Academy, Introduction to Model Context Protocol (Month 1).
-Current lesson: 3, Defining tools with MCP (updated 15/12/2026).
+Current lesson: 5, Implementing a client (updated 15/12/2026). Quiz for lessons 1–4 is due.
 Quizzes: after lessons 4, 7 and 10.
 
 Claude updates this file when Temuge reports progress. Base URL: https://academy.claude.com/courses/introduction-to-model-context-protocol/
@@ -10,8 +10,8 @@ Claude updates this file when Temuge reports progress. Base URL: https://academy
 |---|---|---|---|
 | 1 | Introducing MCP | [link](https://academy.claude.com/courses/introduction-to-model-context-protocol/introducing-mcp) | ✓ |
 | 2 | MCP clients | [link](https://academy.claude.com/courses/introduction-to-model-context-protocol/mcp-clients) | ✓ |
-| 3 | Defining tools with MCP | [link](https://academy.claude.com/courses/introduction-to-model-context-protocol/defining-tools-with-mcp) | |
-| 4 | The server inspector | [link](https://academy.claude.com/courses/introduction-to-model-context-protocol/the-server-inspector) | |
+| 3 | Defining tools with MCP | [link](https://academy.claude.com/courses/introduction-to-model-context-protocol/defining-tools-with-mcp) | ✓ |
+| 4 | The server inspector | [link](https://academy.claude.com/courses/introduction-to-model-context-protocol/the-server-inspector) | ✓ |
 | 5 | Implementing a client | [link](https://academy.claude.com/courses/introduction-to-model-context-protocol/implementing-a-client) | |
 | 6 | Defining resources | [link](https://academy.claude.com/courses/introduction-to-model-context-protocol/defining-resources) | |
 | 7 | Accessing resources | [link](https://academy.claude.com/courses/introduction-to-model-context-protocol/accessing-resources) | |
