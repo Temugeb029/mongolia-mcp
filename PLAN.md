@@ -19,7 +19,7 @@ Work every day, 30–60 min.
 
 | Months | Build | Learn | Done when |
 |---|---|---|---|
-| 1 (to 11/01/2027) | QPay MCP server: `create_invoice` first, on QPay's public Merchant V2 sandbox (never production credentials). Add `check_invoice` once the demo works. Personal sandbox requested from QPay support. | Anthropic Academy: Introduction to Model Context Protocol (finish by ~16/12/2026; quizzes after lessons 4, 7 and 10) | A demo GIF of Claude creating a sandbox invoice |
+| 1 (to 11/01/2027) | QPay MCP server: `create_invoice` first, on QPay's public Merchant V2 sandbox (never production credentials). Add `check_invoice` once the demo works. Sandbox received 15/12/2026. `create_invoice` and `check_payment` work against the live sandbox (`servers/qpay/`). | Anthropic Academy: Introduction to Model Context Protocol (finish by ~16/12/2026; quizzes after lessons 4, 7 and 10) | A demo GIF of Claude creating a sandbox invoice |
 | 2–3 (to 11/03/2027) | e-Barimt receipts, tests, README, publish to npm or PyPI | Prompt engineering tutorial (Jan); Claude Code in Action (Feb) | Installable package, first public post |
 | 4–6 (to 11/06/2027) | Agent for the full flow: order → QPay invoice → e-Barimt receipt. Plus an escrow-style prototype (held → released or refunded), sandbox only. See IDEAS.md. | Building with the Claude API (Mar); MCP: Advanced Topics (Apr); Hugging Face Agents course (May–Jun) | 1 outside user or contributor |
 | 7–12 (to 11/12/2027) | More services (banks, SMS, addresses), a workshop for Mongolian developers | Microsoft AI Agents for Beginners (Jul–Aug); Hugging Face LLM course (Sep–Oct); Google ML Crash Course, selected units (Nov) | 3 talks or workshops, people contacting you for help |
